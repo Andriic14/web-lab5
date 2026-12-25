@@ -1,0 +1,71 @@
+/* Порядок каскадних шарів */
+@layer reset, base, components, utilities;
+
+/* 1. Скидання стандартних стилів */
+@layer reset {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+    }
+
+    img {
+        max-inline-size: 100%;
+        block-size: auto;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        font: inherit;
+    }
+}
+
+/* 2. Дизайн-токени */
+@layer base {
+    :root {
+        color-scheme: light dark;
+
+        /* Кольори */
+        --color-bg: #F1F5F9;
+        --color-card: #FFFFFF;
+        --color-text: #0F172A;
+        --color-muted: #475569;
+        --color-accent: #7C3AED;
+        --color-border: #64748B;
+        --color-focus: #0E7490;
+        --color-error: #B91C1C;
+        --color-on-accent: #FFFFFF;
+
+        /* Шрифти */
+        --font-main: Arial, Helvetica, sans-serif;
+        --font-heading: Georgia, "Times New Roman", serif;
+
+        /* Відступи */
+        --space-xs: 0.25rem;
+        --space-s: 0.5rem;
+        --space-m: 1rem;
+        --space-l: 1.5rem;
+
+        /* Радіуси */
+        --radius-s: 0.375rem;
+        --radius-m: 0.75rem;
+        --radius-pill: 999px;
+
+        /* Тіні */
+        --shadow-card: 0 4px 12px rgb(15 23 42 / 12%);
+    }
+}
+
+/* 3. Компоненти */
+@layer components {
+}
+
+/* 4. Допоміжні класи */
+@layer utilities {
+}
