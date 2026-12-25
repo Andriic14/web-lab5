@@ -280,6 +280,7 @@
 
     /* Характеристики */
     .movie-card dl {
+        display: flow-root;
         margin-block: var(--space-m);
     }
 
@@ -310,7 +311,8 @@
     .movie-card dt:nth-of-type(2)+dd,
     .movie-card dt:nth-of-type(4)+dd,
     .movie-card dt:nth-of-type(5)+dd {
-        display: inline-block;
+        display: flow-root;
+        inline-size: fit-content;
         padding: var(--space-xs) var(--space-s);
         border: 1px solid var(--color-border);
         border-radius: var(--radius-pill);
