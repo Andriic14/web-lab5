@@ -14,7 +14,7 @@
         margin: 0;
     }
 
-    img {
+    img, video {
         max-inline-size: 100%;
         block-size: auto;
     }
@@ -46,6 +46,7 @@
         --color-success-bg: #DCFCE7;
         --color-danger: #991B1B;
         --color-danger-bg: #FEE2E2;
+        --color-stripe: #E2E8F0;
 
         /* Шрифти */
         --font-main: Arial, Helvetica, sans-serif;
@@ -341,6 +342,78 @@
     .movie-card p {
         color: var(--color-muted);
         font-size: 0.9375rem;
+    }
+
+    /* Текстові сторінки */
+    .prose {
+        max-inline-size: 65ch;
+    }
+
+    figcaption {
+        color: var(--color-muted);
+        font-size: 0.875rem;
+    }
+
+    /* Список визначень */
+    .specs dt {
+        float: inline-start;
+        clear: both;
+        inline-size: 10rem;
+        padding-block: var(--space-s);
+        color: var(--color-muted);
+        font-weight: bold;
+    }
+
+    .specs dd {
+        margin: 0;
+        padding-block: var(--space-s);
+        border-block-end: 1px solid var(--color-border);
+    }
+
+    /* Таблиця порівняння */
+    .data-table caption {
+        margin-block-end: var(--space-s);
+        font-weight: bold;
+    }
+
+    .data-table thead th {
+        border-block-end: 3px solid var(--color-accent);
+    }
+
+    .data-table tbody th {
+        background-color: transparent;
+    }
+
+    .data-table tbody tr:nth-child(even) {
+        background-color: var(--color-stripe);
+    }
+
+    .data-table :is(th, td):nth-child(2),
+    .data-table :is(th, td):nth-child(4) {
+        text-align: end;
+    }
+
+    /* Часті запитання */
+    .faq__item {
+        margin-block-end: var(--space-s);
+        padding: var(--space-s) var(--space-m);
+        background-color: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-s);
+    }
+
+    .faq__item summary {
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .faq__item summary::marker {
+        content: "▸ ";
+        color: var(--color-accent);
+    }
+
+    .faq__item[open] summary::marker {
+        content: "▾ ";
     }
 }
 
