@@ -148,7 +148,86 @@
 }
 
 /* 3. Компоненти */
-@layer components {}
+@layer components {
+
+    /* Шапка сайту */
+    .site-header {
+        padding: var(--space-m) var(--space-l);
+        background-color: var(--color-card);
+        border-block-end: 2px solid var(--color-border);
+    }
+
+    .site-header__title {
+        margin-block: 0 var(--space-s);
+        font-family: var(--font-heading);
+        font-size: 1.25rem;
+        font-weight: bold;
+    }
+
+    /* Основна навігація */
+    .site-nav__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .site-nav__list li {
+        display: inline-block;
+        margin: 0 var(--space-s) var(--space-s) 0;
+    }
+
+    .site-nav__list a {
+        display: inline-block;
+        padding: var(--space-xs) var(--space-m);
+        border-radius: var(--radius-pill);
+        text-decoration: none;
+    }
+
+    .site-nav__list a:hover {
+        text-decoration: underline;
+    }
+
+    .site-nav__list a[aria-current="page"] {
+        background-color: var(--color-accent);
+        color: var(--color-on-accent);
+        font-weight: bold;
+    }
+
+    /* Навігація всередині сторінки */
+    .page-nav {
+        padding: var(--space-m);
+        border-inline-start: 3px solid var(--color-accent);
+        background-color: var(--color-card);
+    }
+
+    /* Хлібні крихти */
+    .breadcrumbs ol {
+        list-style: none;
+        padding: 0;
+    }
+
+    .breadcrumbs li {
+        display: inline;
+    }
+
+    .breadcrumbs li+li::before {
+        content: " / ";
+        color: var(--color-muted);
+    }
+
+    /* Підвал */
+    .site-footer {
+        margin-block-start: var(--space-l);
+        padding: var(--space-l);
+        background-color: var(--color-card);
+        border-block-start: 2px solid var(--color-border);
+        color: var(--color-muted);
+    }
+
+    .site-footer p:last-child {
+        margin-block-end: 0;
+    }
+}
 
 /* 4. Допоміжні класи */
 @layer utilities {}
