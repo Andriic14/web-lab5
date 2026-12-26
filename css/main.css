@@ -67,6 +67,27 @@
         /* Тіні */
         --shadow-card: 0 4px 12px rgb(15 23 42 / 12%);
     }
+
+    /* Темна тема */
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --color-bg: #0F172A;
+            --color-card: #1E293B;
+            --color-text: #F1F5F9;
+            --color-muted: #CBD5E1;
+            --color-accent: #A78BFA;
+            --color-border: #94A3B8;
+            --color-focus: #22D3EE;
+            --color-error: #F87171;
+            --color-on-accent: #0F172A;
+            --color-stripe: #334155;
+            --color-success: #86EFAC;
+            --color-success-bg: #14532D;
+            --color-danger: #FCA5A5;
+            --color-danger-bg: #7F1D1D;
+            --shadow-card: 0 4px 12px rgb(0 0 0 / 40%);
+        }
+    }
 }
 
 /* Базові стилі сторінок */
