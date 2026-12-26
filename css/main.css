@@ -14,7 +14,8 @@
         margin: 0;
     }
 
-    img, video {
+    img,
+    video {
         max-inline-size: 100%;
         block-size: auto;
     }
@@ -414,6 +415,106 @@
 
     .faq__item[open] summary::marker {
         content: "▾ ";
+    }
+
+    /* Форми */
+    .form {
+        max-inline-size: 32rem;
+    }
+
+    .form fieldset {
+        margin: 0 0 var(--space-l);
+        padding: var(--space-m);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-m);
+    }
+
+    .form legend {
+        padding-inline: var(--space-s);
+        font-family: var(--font-heading);
+        font-weight: bold;
+    }
+
+    .form ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .form div {
+        margin-block-end: var(--space-m);
+    }
+
+    .form div>label:first-child {
+        display: block;
+        margin-block-end: var(--space-xs);
+        font-weight: bold;
+    }
+
+    .form :where(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+        padding: var(--space-s);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-s);
+        background-color: var(--color-card);
+        color: var(--color-text);
+    }
+
+    .form div> :where(input:not([type="checkbox"]), select, textarea) {
+        display: block;
+        inline-size: 100%;
+    }
+
+    .form [aria-describedby]~p {
+        margin-block: var(--space-xs) 0;
+        color: var(--color-muted);
+        font-size: 0.875rem;
+    }
+
+    .form :where([type="checkbox"], [type="radio"]) {
+        accent-color: var(--color-accent);
+    }
+
+    /* Некоректне значення: колір і товща рамка */
+    .form :user-invalid {
+        border-color: var(--color-error);
+        border-width: 3px;
+    }
+
+    .form :where([type="checkbox"], [type="radio"]):user-invalid+label {
+        color: var(--color-error);
+        text-decoration: underline wavy;
+    }
+
+    /* Кнопки */
+    .form button {
+        margin-inline-end: var(--space-s);
+        padding: var(--space-s) var(--space-l);
+        border: 2px solid var(--color-accent);
+        border-radius: var(--radius-pill);
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .form [type="submit"] {
+        background-color: var(--color-accent);
+        color: var(--color-on-accent);
+    }
+
+    .form [type="submit"]:hover {
+        filter: brightness(0.85);
+    }
+
+    .form [type="reset"] {
+        background-color: var(--color-card);
+        color: var(--color-accent);
+    }
+
+    .form [type="reset"]:hover {
+        background-color: var(--color-stripe);
+    }
+
+    /* Таблиця адміністратора: код вирівняний ліворуч */
+    .data-table--admin :is(th, td):nth-child(2) {
+        text-align: start;
     }
 }
 

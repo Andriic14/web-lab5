@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Каталог фільмів та серіалів, які зараз у тренді: постери, жанри, дати прем'єр і тривалість. Навчальний проєкт Гуменюка Андрія.">
+  <meta name="description"
+    content="Каталог фільмів та серіалів, які зараз у тренді: постери, жанри, дати прем'єр і тривалість. Навчальний проєкт Гуменюка Андрія.">
   <title>Фільми та серіали – Каталог фільмів</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/main.css">
 </head>
+
 <body>
   <header class="site-header">
     <p class="site-header__title">Каталог фільмів</p>
@@ -46,7 +49,7 @@
 
     <section id="filters">
       <h2>Фільтри</h2>
-      <form action="#" method="get">
+      <form class="form" action="#" method="get">
 
         <fieldset>
           <legend>Тип</legend>
@@ -88,24 +91,16 @@
       </form>
     </section>
 
-    <section id="catalog">
+    <section id="catalog" class="catalog">
       <h2>Зараз у тренді</h2>
-      <ul>
+      <ul class="catalog__list">
 
         <li>
-          <article data-type="movie" data-genre="scifi">
+          <article class="movie-card" data-type="movie" data-genre="scifi" data-watched="true">
             <h3><a href="details.html">The Odyssey</a></h3>
-            <img
-              src="images/the-odyssey-300.jpg"
-              srcset="images/the-odyssey-300.jpg 300w,
-                      images/the-odyssey-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер фільму The Odyssey"
-              title="The Odyssey"
-              fetchpriority="high"
->
+            <img src="images/the-odyssey-300.jpg" srcset="images/the-odyssey-300.jpg 300w,
+                      images/the-odyssey-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер фільму The Odyssey" title="The Odyssey" fetchpriority="high">
             <dl>
               <dt>Тип</dt>
               <dd>Фільм</dd>
@@ -118,24 +113,17 @@
               <dt>Переглянуто</dt>
               <dd>Так</dd>
             </dl>
-            <p>Після Троянської війни Одіссей вирушає у небезпечну подорож додому до Ітаки, зустрічаючи міфічних істот і випробування. Епічна екранізація Кристофера Нолана.</p>
+            <p>Після Троянської війни Одіссей вирушає у небезпечну подорож додому до Ітаки, зустрічаючи міфічних істот і
+              випробування. Епічна екранізація Кристофера Нолана.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="movie" data-genre="scifi">
+          <article class="movie-card" data-type="movie" data-genre="scifi" data-watched="true">
             <h3><a href="details.html">Project Hail Mary</a></h3>
-            <img
-              src="images/project-hail-mary-300.jpg"
-              srcset="images/project-hail-mary-300.jpg 300w,
-                      images/project-hail-mary-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер фільму Project Hail Mary"
-              title="Project Hail Mary"
-              loading="lazy"
->
+            <img src="images/project-hail-mary-300.jpg" srcset="images/project-hail-mary-300.jpg 300w,
+                      images/project-hail-mary-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер фільму Project Hail Mary" title="Project Hail Mary" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Фільм</dd>
@@ -148,24 +136,17 @@
               <dt>Переглянуто</dt>
               <dd>Так</dd>
             </dl>
-            <p>Учитель прокидається самотнім на космічному кораблі й поступово згадує свою місію: врятувати Землю від загадкової загрози.</p>
+            <p>Учитель прокидається самотнім на космічному кораблі й поступово згадує свою місію: врятувати Землю від
+              загадкової загрози.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="movie" data-genre="comedy">
+          <article class="movie-card" data-type="movie" data-genre="comedy" data-watched="false">
             <h3><a href="details.html">The Super Mario Galaxy Movie</a></h3>
-            <img
-              src="images/the-super-mario-galaxy-movie-300.jpg"
-              srcset="images/the-super-mario-galaxy-movie-300.jpg 300w,
-                      images/the-super-mario-galaxy-movie-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер фільму The Super Mario Galaxy Movie"
-              title="The Super Mario Galaxy Movie"
-              loading="lazy"
->
+            <img src="images/the-super-mario-galaxy-movie-300.jpg" srcset="images/the-super-mario-galaxy-movie-300.jpg 300w,
+                      images/the-super-mario-galaxy-movie-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер фільму The Super Mario Galaxy Movie" title="The Super Mario Galaxy Movie" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Фільм</dd>
@@ -178,24 +159,17 @@
               <dt>Переглянуто</dt>
               <dd>Ні</dd>
             </dl>
-            <p>Маріо та його друзі вирушають у нову космічну пригоду, що переносить знайомий світ Nintendo далеко за межі Грибного королівства.</p>
+            <p>Маріо та його друзі вирушають у нову космічну пригоду, що переносить знайомий світ Nintendo далеко за
+              межі Грибного королівства.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="movie" data-genre="comedy">
+          <article class="movie-card" data-type="movie" data-genre="comedy" data-watched="false">
             <h3><a href="details.html">Toy Story 5</a></h3>
-            <img
-              src="images/toy-story-5-300.jpg"
-              srcset="images/toy-story-5-300.jpg 300w,
-                      images/toy-story-5-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер фільму Toy Story 5"
-              title="Toy Story 5"
-              loading="lazy"
->
+            <img src="images/toy-story-5-300.jpg" srcset="images/toy-story-5-300.jpg 300w,
+                      images/toy-story-5-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер фільму Toy Story 5" title="Toy Story 5" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Фільм</dd>
@@ -208,24 +182,17 @@
               <dt>Переглянуто</dt>
               <dd>Ні</dd>
             </dl>
-            <p>Вуді, Базз і Джессі стикаються з новим викликом, коли у житті Бонні з'являється сучасний гаджет, який змінює звичний світ іграшок.</p>
+            <p>Вуді, Базз і Джессі стикаються з новим викликом, коли у житті Бонні з'являється сучасний гаджет, який
+              змінює звичний світ іграшок.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="movie" data-genre="thriller">
+          <article class="movie-card" data-type="movie" data-genre="thriller" data-watched="false">
             <h3><a href="details.html">Disclosure Day</a></h3>
-            <img
-              src="images/disclosure-day-300.jpg"
-              srcset="images/disclosure-day-300.jpg 300w,
-                      images/disclosure-day-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер фільму Disclosure Day"
-              title="Disclosure Day"
-              loading="lazy"
->
+            <img src="images/disclosure-day-300.jpg" srcset="images/disclosure-day-300.jpg 300w,
+                      images/disclosure-day-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер фільму Disclosure Day" title="Disclosure Day" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Фільм</dd>
@@ -238,24 +205,17 @@
               <dt>Переглянуто</dt>
               <dd>Ні</dd>
             </dl>
-            <p>Людство отримує доказ існування позаземного життя, після чого світ змушений зіткнутися з правдою, яка може змінити все. Науково-фантастичний трилер Стівена Спілберга.</p>
+            <p>Людство отримує доказ існування позаземного життя, після чого світ змушений зіткнутися з правдою, яка
+              може змінити все. Науково-фантастичний трилер Стівена Спілберга.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="movie" data-genre="action">
+          <article class="movie-card" data-type="movie" data-genre="action" data-watched="true">
             <h3><a href="details.html">Spider-Man: Brand New Day</a></h3>
-            <img
-              src="images/spider-man-brand-new-day-300.jpg"
-              srcset="images/spider-man-brand-new-day-300.jpg 300w,
-                      images/spider-man-brand-new-day-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер фільму Spider-Man: Brand New Day"
-              title="Spider-Man: Brand New Day"
-              loading="lazy"
->
+            <img src="images/spider-man-brand-new-day-300.jpg" srcset="images/spider-man-brand-new-day-300.jpg 300w,
+                      images/spider-man-brand-new-day-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер фільму Spider-Man: Brand New Day" title="Spider-Man: Brand New Day" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Фільм</dd>
@@ -268,24 +228,17 @@
               <dt>Переглянуто</dt>
               <dd>Так</dd>
             </dl>
-            <p>Пітер Паркер намагається жити самотнім життям супергероя, але поява нової небезпеки змушує його знову вступити в боротьбу.</p>
+            <p>Пітер Паркер намагається жити самотнім життям супергероя, але поява нової небезпеки змушує його знову
+              вступити в боротьбу.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="series" data-genre="thriller">
+          <article class="movie-card" data-type="series" data-genre="thriller" data-watched="false">
             <h3><a href="details.html">His &amp; Hers</a></h3>
-            <img
-              src="images/his-and-hers-300.jpg"
-              srcset="images/his-and-hers-300.jpg 300w,
-                      images/his-and-hers-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер серіалу His &amp; Hers"
-              title="His &amp; Hers"
-              loading="lazy"
->
+            <img src="images/his-and-hers-300.jpg" srcset="images/his-and-hers-300.jpg 300w,
+                      images/his-and-hers-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер серіалу His &amp; Hers" title="His &amp; Hers" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Серіал</dd>
@@ -298,24 +251,17 @@
               <dt>Переглянуто</dt>
               <dd>Ні</dd>
             </dl>
-            <p>Журналістка повертається до рідного міста, щоб розслідувати вбивство, а головним слідчим у справі виявляється її відчужений чоловік.</p>
+            <p>Журналістка повертається до рідного міста, щоб розслідувати вбивство, а головним слідчим у справі
+              виявляється її відчужений чоловік.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="series" data-genre="scifi">
+          <article class="movie-card" data-type="series" data-genre="scifi" data-watched="true">
             <h3><a href="details.html">A Knight of the Seven Kingdoms</a></h3>
-            <img
-              src="images/a-knight-of-the-seven-kingdoms-300.jpg"
-              srcset="images/a-knight-of-the-seven-kingdoms-300.jpg 300w,
-                      images/a-knight-of-the-seven-kingdoms-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер серіалу A Knight of the Seven Kingdoms"
-              title="A Knight of the Seven Kingdoms"
-              loading="lazy"
->
+            <img src="images/a-knight-of-the-seven-kingdoms-300.jpg" srcset="images/a-knight-of-the-seven-kingdoms-300.jpg 300w,
+                      images/a-knight-of-the-seven-kingdoms-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер серіалу A Knight of the Seven Kingdoms" title="A Knight of the Seven Kingdoms" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Серіал</dd>
@@ -328,24 +274,17 @@
               <dt>Переглянуто</dt>
               <dd>Так</dd>
             </dl>
-            <p>За століття до подій «Гри престолів» лицар Дунк і його юний зброєносець Ег мандрують Вестеросом та потрапляють у небезпечні пригоди.</p>
+            <p>За століття до подій «Гри престолів» лицар Дунк і його юний зброєносець Ег мандрують Вестеросом та
+              потрапляють у небезпечні пригоди.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="series" data-genre="scifi">
+          <article class="movie-card" data-type="series" data-genre="scifi" data-watched="false">
             <h3><a href="details.html">Wonder Man</a></h3>
-            <img
-              src="images/wonder-man-300.jpg"
-              srcset="images/wonder-man-300.jpg 300w,
-                      images/wonder-man-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер серіалу Wonder Man"
-              title="Wonder Man"
-              loading="lazy"
->
+            <img src="images/wonder-man-300.jpg" srcset="images/wonder-man-300.jpg 300w,
+                      images/wonder-man-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер серіалу Wonder Man" title="Wonder Man" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Серіал</dd>
@@ -358,24 +297,17 @@
               <dt>Переглянуто</dt>
               <dd>Ні</dd>
             </dl>
-            <p>Невдачливий актор Саймон Вільямс отримує шанс зіграти супергероя, але поступово виявляє, що сам володіє надзвичайними здібностями.</p>
+            <p>Невдачливий актор Саймон Вільямс отримує шанс зіграти супергероя, але поступово виявляє, що сам володіє
+              надзвичайними здібностями.</p>
           </article>
         </li>
 
         <li>
-          <article data-type="series" data-genre="drama">
+          <article class="movie-card" data-type="series" data-genre="drama" data-watched="false">
             <h3><a href="details.html">East of Eden</a></h3>
-            <img
-              src="images/east-of-eden-300.jpg"
-              srcset="images/east-of-eden-300.jpg 300w,
-                      images/east-of-eden-600.jpg 600w"
-              sizes="300px"
-              width="300"
-              height="450"
-              alt="Постер серіалу East of Eden"
-              title="East of Eden"
-              loading="lazy"
->
+            <img src="images/east-of-eden-300.jpg" srcset="images/east-of-eden-300.jpg 300w,
+                      images/east-of-eden-600.jpg 600w" sizes="300px" width="300" height="450"
+              alt="Постер серіалу East of Eden" title="East of Eden" loading="lazy">
             <dl>
               <dt>Тип</dt>
               <dd>Серіал</dd>
@@ -388,7 +320,8 @@
               <dt>Переглянуто</dt>
               <dd>Ні</dd>
             </dl>
-            <p>Масштабна історія родини Трасків розгортається на тлі Каліфорнії початку XX століття, а життя двох братів назавжди змінює загадкова Кеті.</p>
+            <p>Масштабна історія родини Трасків розгортається на тлі Каліфорнії початку XX століття, а життя двох братів
+              назавжди змінює загадкова Кеті.</p>
           </article>
         </li>
 
@@ -399,26 +332,14 @@
       <h2>Мої улюблені</h2>
 
       <figure>
-        <img
-          src="images/shawshank-redemption.jpg"
-          width="300"
-          height="450"
-          alt="Постер фільму Втеча з Шоушенка"
-          title="Втеча з Шоушенка"
-          loading="lazy"
->
+        <img src="images/shawshank-redemption.jpg" width="300" height="450" alt="Постер фільму Втеча з Шоушенка"
+          title="Втеча з Шоушенка" loading="lazy">
         <figcaption>Мій улюблений фільм: Втеча з Шоушенка</figcaption>
       </figure>
 
       <figure>
-        <img
-          src="images/breaking-bad.jpg"
-          width="300"
-          height="450"
-          alt="Постер серіалу Пуститись берега"
-          title="Пуститись берега"
-          loading="lazy"
->
+        <img src="images/breaking-bad.jpg" width="300" height="450" alt="Постер серіалу Пуститись берега"
+          title="Пуститись берега" loading="lazy">
         <figcaption>Мій улюблений серіал: Пуститись берега</figcaption>
       </figure>
     </section>
@@ -452,4 +373,5 @@
   </footer>
 
 </body>
+
 </html>
